@@ -1,0 +1,12 @@
+{
+	"name": "caresync-adf-project-2",
+	"properties": {
+		"globalParameters": {
+			"email_receipient": {
+				"type": "string",
+				"value": "sanjanas94722@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
