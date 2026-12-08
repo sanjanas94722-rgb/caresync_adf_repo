@@ -66,7 +66,7 @@ The Azure Data Factory implementation consists of five interconnected pipelines.
 
 ### 1. `pl_master` — End-to-End Orchestrator
 
-![Master Pipeline](assets/screenshots/pipelines/pl_master.webp)
+![Master Pipeline]
 
 The master pipeline coordinates the complete ingestion and transformation workflow.
 
@@ -103,8 +103,7 @@ This pipeline acts as the controller for metadata-driven ingestion.
 
 ### 3. `pl_source_silver_inner` — Dynamic Ingestion & Silver Transformation Worker
 
-![Source Silver Inner Pipeline](assets/screenshots/pipelines/pl_source_silver_inner.webp)
-
+![Source Silver Inner Pipeline]
 This pipeline performs the actual per-table ingestion and coordinates the initial lakehouse transformation stages.
 
 **Parameters:**
@@ -127,7 +126,7 @@ This pipeline performs the actual per-table ingestion and coordinates the initia
 
 ### 4. `pl_silver_to_gold` — Gold Layer Aggregation Orchestrator
 
-![Silver to Gold Pipeline](assets/screenshots/pipelines/pl_silver_to_gold.webp)
+![Silver to Gold Pipeline]
 
 This pipeline coordinates the final transformation stage of the Medallion architecture.
 
@@ -146,7 +145,7 @@ This pipeline coordinates the final transformation stage of the Medallion archit
 
 ### 5. `pl_send_email` — Pipeline Execution Summary & Alerting
 
-![Email Pipeline](assets/screenshots/pipelines/pl_send_email.webp)
+![Email Pipeline]
 
 This pipeline prepares an execution summary and sends the results to Azure Logic Apps.
 
@@ -168,7 +167,7 @@ This pipeline prepares an execution summary and sends the results to Azure Logic
 
 ## 📧 Azure Logic Apps — Automated Email Notification
 
-![Logic App Workflow](assets/screenshots/logic-apps/logic_app_email_workflow.webp)
+![Logic App Workflow]
 
 Azure Logic Apps handles the final email delivery process.
 
