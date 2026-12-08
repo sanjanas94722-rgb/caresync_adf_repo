@@ -82,8 +82,7 @@ The master pipeline coordinates the complete ingestion and transformation workfl
 
 ### 2. `pl_source_silver_main` — Source-to-Silver Controller
 
-![Source Silver Main Pipeline](assets/screenshots/pipelines/pl_source_silver_main.webp)
-
+![Source Silver Main Pipeline]
 This pipeline acts as the controller for metadata-driven ingestion.
 
 **Parameters:**
